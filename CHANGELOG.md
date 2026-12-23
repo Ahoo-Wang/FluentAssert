@@ -7,6 +7,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- Issue form for an agent skill that says something wrong or was not loaded; the skill `fluent-assert` says when and
+  where to report it.
+
 ## [1.3.1] - 2026-11-24
 
 No API change; the library behaves exactly like 1.3.0.
